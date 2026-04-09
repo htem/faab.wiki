@@ -1,4 +1,4 @@
-## General philosophy and standards
+# General philosophy and standards
 Collaboratively producing and analyzing a connectome from the FAAB dataset depends on the work of many individuals, requiring mutual respect and trust to maintain a productive and collegial community.
 
 _It is critical that proofreading and annotation edits are made responsibly._ Edits will be reviewed periodically and additional training may be required if an individual makes frequent errors. If an individual's edits cause ongoing problems for the community, access privileges may be revoked.
