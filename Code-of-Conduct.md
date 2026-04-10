@@ -5,7 +5,7 @@ _It is critical that proofreading and annotation edits are made responsibly._ Ed
 
 _Open communication is a core tenet of this community._ The [Slack workspace](http://hms-faab.slack.com/) is our primary method for communication. All active members of the community must check Slack regularly and have notifications turned on for direct messages and being tagged in posts.
 
-_Individuals are not permitted to use FAAB community data for any purpose without the explicit consent of the data owner(s) (see the [Data ownership](#Data-ownership-and-attribution)). Results of proofreading and annotation are immediately public to the community, similar to working in an open lab notebook, and should be considered unpublished work. Information derived from this work should not be shared with anyone who has not been authorized to have access to these data and who has not agreed to these terms. Breaking this rule is a breach of scientific ethics, and will lead to access privileges being immediately revoked.
+_Individuals are not permitted to use FAAB community data for any purpose without the explicit consent of the data owner(s)_ (see the [Data ownership](#Data-ownership-and-attribution)). Results of proofreading and annotation are immediately public to the community, similar to working in an open lab notebook, and should be considered unpublished work. Information derived from this work should not be shared with anyone who has not been authorized to have access to these data and who has not agreed to these terms. Breaking this rule is a breach of scientific ethics, and will lead to access privileges being immediately revoked.
 
 
 # Joining the community
