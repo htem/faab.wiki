@@ -17,7 +17,7 @@ As a first step toward joining the FAAB community, we ask that lab heads send th
 ## Proofreading approach
 Proofreading is a skill, and true mastery of reconstructing neurons takes time and effort. We do not require mastery to pass the proofreading test but ask that all proofreaders focus on the “low hanging fruits” and only make edits that are clearly correct. This approach has been previously taken in the FAFB FlyWire dataset, and allowed for the collective expertise to increase as the "low hanging" edits were made. For more details about our proofreading workflow, see proofreading logistics.
 
-### Data ownership and attribution
+## Data ownership and attribution
 There are two stages in any proofreading project. The first is _exploratory proofreading_, which is used to identify neurons of interest in the dataset. The second is a _formal proofreading_ project, which is more thorough and necessary for data ownership. It is important to clarify that data ownership does not imply absolute control over the data. However, it does protect your interests. 
 
 For initial proofreading efforts, we still expect individuals to follow guidelines for formal proofreading projects, though we anticipate less potential for overlap, as this is an important practice for maintaining a fair and collaborative community. Individuals should not be participating in more than one formal proofreading project at a time, but multiple people can be involved in the same project.
