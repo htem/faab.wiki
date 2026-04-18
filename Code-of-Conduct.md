@@ -14,18 +14,18 @@ We warmly welcome additional users to participate in proofreading and/or annotat
 As a first step toward joining the FAAB community, we ask that lab heads send the Steering Committee a brief proposal describing their scientific goals related to the use of the dataset. This will give the existing community a clear idea of the specific cell populations or circuits that you are interested in and a sense for how much proofreading and annotation effort you can commit to the shared goal of producing a complete connectome. The goal is to have initial interests on paper to minimize project overlap, identify opportunities for collaboration, and make sure everyone is on the same page.
 
 
-## Proofreading approach
+# Proofreading approach
 Proofreading is a skill, and true mastery of reconstructing neurons takes time and effort. We do not require mastery to pass the proofreading test but ask that all proofreaders focus on the “low hanging fruits” and only make edits that are clearly correct. This approach has been previously taken in the FAFB FlyWire dataset, and allowed for the collective expertise to increase as the "low hanging" edits were made. For more details about our proofreading workflow, see proofreading logistics.
 
-## Data ownership and attribution
+# Data ownership and attribution
 There are two stages in any proofreading project. The first is _exploratory proofreading_, which is used to identify neurons of interest in the dataset. The second is a _formal proofreading_ project, which is more thorough and necessary for data ownership. It is important to clarify that data ownership does not imply absolute control over the data. However, it does protect your interests. 
 
 For initial proofreading efforts, we still expect individuals to follow guidelines for formal proofreading projects, though we anticipate less potential for overlap, as this is an important practice for maintaining a fair and collaborative community. Individuals should not be participating in more than one formal proofreading project at a time, but multiple people can be involved in the same project.
 
-### Exploratory proofreading
+## Exploratory proofreading
 To find your neurons of interest, you will likely need to spend some time proofreading neuronal backbones. Some of these edits may enable formal proofreading projects, but many will not. These are still useful, as they will contribute to the collaborative community and may enable future projects by other groups. This is an important aspect of working in a collaborative community. You should not expect that exploratory proofreading will lead to authorship on papers related to those neurons unless you undertake a formal proofreading project related to them.
 
-### Formal proofreading
+## Formal proofreading
 We are using the #proofreading-projects Slack channel to keep a record of what projects are ongoing and what has been completed. Please do not edit messages on Slack. Instead, post a reply to edit or correct a previous post. 
 
 In the initial phase of proofreading, projects will be assigned based on your proofreading team and scientific interests. If you are interested in a scientific question outside of the existing proofreading team projects, please contact the Steering Committee to discuss.
@@ -41,7 +41,7 @@ Once the proofreading project has been completed, the team lead will make a comm
 Please note that anyone is allowed to proofread any neuron in the dataset, regardless of whether that neuron is part of a formal proofreading project or not. It is sometimes difficult to know if a neuron is part of another group’s project. If you realize that you have made an edit to a neuron that is part of a different proofreading project, we request that you send the relevant person(s) a Slack message.
 
 
-## Publication and data sharing
+# Publication and data sharing
 There is a general moratorium/embargo on publishing (including preprinting) any studies that involve direct use of the dataset before the initial dataset preprint (planned to occur within 24 months of the start of grant, so by May 2027).
 
 Individuals must have permission from the Steering Committee and the data owner(s) in order to share unpublished FAAB data at a conference, symposium, or with anyone outside of the community.
