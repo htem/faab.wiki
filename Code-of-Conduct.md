@@ -67,6 +67,11 @@ b. In the (less likely) case that the work does not make use of any previously p
 c. For edge cases of work not involving the autosegmentation or annotation, the producers of the aligned dataset would be co-authors.
 Once the initial dataset preprint has appeared, it should be cited in all future manuscripts that make use of the dataset. At that point, co-authorship requirements would revert to scientific norms, but studies relying on access to unpublished data prior to the preprint should still recognize the contributors to the resource with co-authorship. In addition, meaningful contributions to manuscripts by other dataset users should be recognized with co-authorship and otherwise handled in a manner consistent with scientific standards.
 
+
+# Community expectations
+If a member's actions violate this Code of Conduct, access and privileges may be limited or revoked. Examples of violations include: unauthorized sharing with anyone who is not a member of the community, starting new projects or overtaking the projects of others without first discussing with the community, or repeated errors that cause ongoing problems for the community.
+
+
 # Amendments
 We expect to make modifications to this document. We also invite the community’s input concerning additions and/or modifications to these policies. Please contact the Steering Committee to offer suggestions. Ultimately, the Steering Committee reserves the right to make final decisions about proofreading and data ownership guidelines, but our main goal is to enable scientific progress by keeping the community harmonious, productive, and free of conflict.
 
