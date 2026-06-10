@@ -45,7 +45,7 @@ We are using the #proofreading-projects Slack channel to keep a record of what p
 
 In the initial phase of proofreading, projects will be assigned based on your proofreading team and scientific interests. If you are interested in a scientific question outside of the existing proofreading team projects, please contact the Steering Committee to discuss.
 
-Within each proofreading team, there will be multiple ongoing proofreading projects. Team leads will make a post in the #proofreading-projects channel for each ongoing project that includes:
+Within each proofreading team, there may be multiple ongoing proofreading projects. Team leads will make a post in the #proofreading-projects channel for each ongoing project that includes:
 1. a description of the project,
 2. the type of data that is being collected, and 
 3. a list of the individual(s) involved in that project. 
